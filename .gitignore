@@ -1,0 +1,24 @@
+# 构建产物与大文件（exe 158 MiB，严禁进 git：GitHub 超过 100 MiB 会拒绝）
+dist/
+build/
+*.exe
+*.zip
+*.pyc
+__pycache__/
+
+# 本地验证、评审与分发产物
+review_p05/
+分享包/
+site/
+示例输出/
+*.miora
+*.genie
+.wbapp_*.genie
+.workbuddy/
+
+# 本机配置、密钥与日志（API Key 由 DPAPI 加密存在 %APPDATA%/VideoNotes/）
+config.json
+cookies.txt
+log.txt
+.env
+.env.*

@@ -1,0 +1,6 @@
+yt-dlp>=2025.1.1
+imageio-ffmpeg>=0.6.0
+pystray>=0.19.5
+Pillow>=10.0.0
+# 可选：没有平台字幕时的本地语音转写（打进 exe 后朋友也无需安装）
+faster-whisper>=1.1.0
